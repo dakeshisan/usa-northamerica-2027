@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>США + Сев. Америка 2027 — план по дням (фото, погода, утро/день/вечер)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FAF6EE; --coral:#FF7A59; --teal:#16B8A6; --canyon:#E0794A; --leaf:#3FA66A;
+  --blue:#2F6FB0; --navy:#1E3A5F; --slate:#5B6B7B; --ink:#23262B; --muted:#717784;
+  --line:#E7E0D2; --warn:#C7472B; --warnbg:#FBEAE5; --gold:#A9701A;
+  --card:#FFFFFF; --shadow:0 6px 22px rgba(30,40,60,.08),0 2px 6px rgba(30,40,60,.05);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Manrope,system-ui,sans-serif;color:var(--ink);
+  background:linear-gradient(180deg,#FFF7EC 0%,var(--cream) 24%,#F2F4F3 72%,#EAF1F6 100%);line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:880px;margin:0 auto;padding:0 18px}
+a{color:var(--blue);text-decoration:none}
+.topnav{padding:16px 0 0;font-size:13px;font-weight:600;display:flex;gap:16px;flex-wrap:wrap}
+.topnav a{color:var(--slate)}
+
+.hero{margin:14px 0 8px;padding:28px 26px;border-radius:20px;color:#fff;
+  background:linear-gradient(135deg,#FF8A5B 0%,#F26A6A 30%,#17B5A4 70%,#2F6FB0 100%);box-shadow:var(--shadow)}
+.hero .kick{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.92}
+.hero h1{font-family:Fraunces,serif;font-weight:600;font-size:clamp(24px,5.4vw,37px);line-height:1.07;margin:7px 0 6px}
+.hero .sub{font-size:14.5px;font-weight:500;opacity:.96;max-width:620px}
+.hero .pin{display:inline-block;margin-top:13px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);padding:8px 13px;border-radius:999px;font-weight:700;font-size:13px}
+
+.callout{background:#fff;border-left:4px solid var(--teal);border-radius:12px;padding:13px 16px;margin:16px 0 6px;font-size:13px;box-shadow:var(--shadow)}
+.callout b{color:var(--ink)}
+
+.phase{margin:30px 0 10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.phase .pname{font-family:Fraunces,serif;font-weight:600;font-size:21px}
+.phase .pdate{font-size:12.5px;font-weight:700;color:#fff;padding:3px 11px;border-radius:999px}
+.p-pro .pdate{background:#9AA6B2}.p-mar .pdate{background:var(--coral)}.p-apr .pdate{background:var(--canyon)}
+.p-may .pdate{background:var(--leaf)}.p-jun .pdate{background:var(--blue)}
+
+.loc{background:#fff;border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 16px;border-top:4px solid var(--line)}
+.b-pro{border-top-color:#9AA6B2}.b-mar{border-top-color:var(--coral)}.b-apr{border-top-color:var(--canyon)}
+.b-may{border-top-color:var(--leaf)}.b-jun{border-top-color:var(--blue)}
+.locimg{width:100%;height:190px;object-fit:cover;display:block;background:#E7E0D2}
+.locbody{padding:14px 17px 16px}
+.lochead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:3px}
+.lochead h3{font-size:18px;font-weight:800;margin:0;flex:1}
+.lochead .ld{font-size:12px;font-weight:700;color:var(--navy);background:#EEF3F7;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.wx{display:inline-block;font-size:12.5px;font-weight:600;color:#3C4350;background:#F3F0E8;border-radius:8px;padding:5px 10px;margin:7px 0 4px}
+.note-x{color:var(--warn);font-weight:700}
+.parts{margin-top:8px;display:flex;flex-direction:column;gap:7px}
+.part{display:flex;gap:9px;font-size:13.5px;align-items:baseline}
+.part .pt{flex:0 0 64px;font-weight:700;font-size:12px;color:var(--muted)}
+.part .pv{flex:1}
+.part .pv b{font-weight:800}
+.flag{display:inline-block;background:var(--warnbg);color:var(--warn);font-weight:700;font-size:11px;padding:1px 6px;border-radius:5px}
+
+.foot{margin:26px 0 50px;padding:16px 18px;background:#1E3A5F;color:#C6D4E2;border-radius:14px;font-size:12px;line-height:1.6}
+.foot b{color:#fff}
+@media(max-width:600px){.hero{padding:22px 16px}.locimg{height:160px}.part .pt{flex-basis:54px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topnav">
+    <a href="usa_north_america_route_2027.html">← Каркас (обзор)</a>
+    <a href="travels_2026_2027_hub.html">Все поездки 2026–2027</a>
+  </div>
+
+  <header class="hero">
+    <div class="kick">План по дням · фото · погода · утро / день / вечер</div>
+    <h1>США + Северная Америка 2027<br>день за днём</h1>
+    <div class="sub">~118 дней, 8 марта → начало июля. Каждый сегмент — с фото, средней погодой сезона и активностями на утро, день и вечер.</div>
+    <div class="pin">★ Всё привязано к жёсткому якорю: кэмп 7–11 мая</div>
+  </header>
+
+  <div class="callout">
+    <b>Как читать:</b> у каждого места — фото, <b>погодная норма сезона</b> (средняя за многие годы, не прогноз) и план на <b>🌅 утро / ☀️ день / 🌙 вечер</b>. <span class="flag">🔴</span> — что важно/бронировать. Даты — ориентир от кэмпа 7–11 мая.
+  </div>
+
+  <!-- ===== PROLOGUE ===== -->
+  <div class="phase p-pro"><span class="pname">Пролог · Восток США</span><span class="pdate">8–13 мар</span></div>
+
+  <div class="loc b-pro">
+    <img class="locimg" loading="lazy" alt="Нью-Йорк" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Нью-Йорк</h3><span class="ld">Д1–3 · 8–10 мар</span></div>
+      <div class="wx">☀️ день +8° · ночь 0° · прохладно, ветрено, возможен дождь</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Прилёт, заселение на Манхэттене, прогулка по Сентрал-парку</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Статуя Свободы + Эллис-Айленд <span class="flag">🔴 паром заранее</span>, смотровая Edge/Empire State</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Таймс-сквер, мюзикл на Бродвее</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-pro">
+    <img class="locimg" loading="lazy" alt="Вашингтон" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Aerial_view_of_Lincoln_Memorial_-_east_side_EDIT.jpeg/960px-Aerial_view_of_Lincoln_Memorial_-_east_side_EDIT.jpeg">
+    <div class="locbody">
+      <div class="lochead"><h3>Вашингтон</h3><span class="ld">Д4–5 · 11–12 мар</span></div>
+      <div class="wx">☀️ день +12° · ночь +2° · ранняя весна</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Поезд Acela из NY (~3,5 ч), Капитолий</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Смитсоновские музеи (бесплатно) — космос, природа</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Мемориалы Линкольна/Вашингтона в подсветке. Утром Д6 → Майами → Теркс</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MARCH ===== -->
+  <div class="phase p-mar"><span class="pname">Март · юг, тепло</span><span class="pdate">13–30 мар</span></div>
+
+  <div class="loc b-mar">
+    <img class="locimg" loading="lazy" alt="Теркс-и-Кайкос" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Turtle_Cove_Providenciales_Beach.jpg/960px-Turtle_Cove_Providenciales_Beach.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>🏝 Теркс-и-Кайкос · Grace Bay</h3><span class="ld">Д7–22 · 14–22 мар · ★ якорь</span></div>
+      <div class="wx">☀️ день +28° · ночь +23° · сухо, до сезона ураганов · вода +26°</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Пляж Grace Bay, снорклинг на рифе (первые дни — мягкая адаптация джетлага)</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Катамаран, day-trip на необитаемый Iguana Island, SUP/каяк</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Закат на отмели, ужины у воды</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-mar">
+    <img class="locimg" loading="lazy" alt="Тулум" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Tulum_2.jpg/960px-Tulum_2.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>🇲🇽 Ривьера-Майя · Тулум</h3><span class="ld">Д23–24, 28–30 · ★ якорь</span></div>
+      <div class="wx">☀️ день +29° · ночь +20° · сухо <span class="note-x">(жёстко в марте — с апреля саргассум)</span></div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Руины Тулум на скале над морем, пляж внизу</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Сеноты, пирамида Коба (можно подняться)</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">5-я авеню Плая-дель-Кармен, ужин</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-mar">
+    <img class="locimg" loading="lazy" alt="Чичен-Ица" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/960px-Chichen_Itza_3.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Чичен-Ица + сеноты</h3><span class="ld">Д25–27</span></div>
+      <div class="wx">☀️ день +33° · ночь +19° · в глубине жарче, чем на побережье</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Ранний выезд на Чичен-Ицу (до жары и толп), пирамида Кукулькан</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Купание в сеноте Ик-Киль; на след. дни — эко-парк Xcaret/Xel-Há</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Вечернее шоу Xcaret (история Мексики)</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-mar">
+    <img class="locimg" loading="lazy" alt="Теотиуакан, Мехико" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Teotihuac%C3%A1n-5973.JPG/960px-Teotihuac%C3%A1n-5973.JPG">
+    <div class="locbody">
+      <div class="lochead"><h3>Мехико</h3><span class="ld">Д31–34 · 31 мар – 3 апр</span></div>
+      <div class="wx">☀️ день +26° · ночь +11° · сухо, высота 2240 м (солнце сильное)</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Пирамиды Теотиуакан (Солнца и Луны), ранний выезд</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Музей антропологии (майя/ацтеки), парк и замок Чапультепек</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Сокало, Койоакан (дом Фриды Кало); KidZania для младшего</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== APRIL ===== -->
+  <div class="phase p-apr"><span class="pname">Апрель · пустыни + юг Калифорнии</span><span class="pdate">4–27 апр</span></div>
+
+  <div class="loc b-apr">
+    <img class="locimg" loading="lazy" alt="Лас-Вегас" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Las_Vegas_Strip_09_2017_4897.jpg/960px-Las_Vegas_Strip_09_2017_4897.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Лас-Вегас → старт Гранд-кольца</h3><span class="ld">Д35 · 4 апр</span></div>
+      <div class="wx">☀️ день +27° · ночь +13° · сухо</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Перелёт Мехико → Лас-Вегас, аренда SUV</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Стрип, тематические отели</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Фонтаны Bellagio, огни города</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-apr">
+    <img class="locimg" loading="lazy" alt="Зайон" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Zion_angels_landing_view.jpg/960px-Zion_angels_landing_view.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Зайон (база А)</h3><span class="ld">Д36–37 · 5–6 апр</span></div>
+      <div class="wx">☀️ день +22° · ночь +7°</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Шаттл в каньон (личные авто внутрь нельзя)</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Тропы Riverside Walk / Emerald Pools (посильно ребёнку)</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Закат на красных скалах, Спрингдейл</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-apr">
+    <img class="locimg" loading="lazy" alt="Брайс-Каньон" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Inspiration_Point_Bryce_Canyon_November_2018_panorama.jpg/960px-Inspiration_Point_Bryce_Canyon_November_2018_panorama.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Брайс-Каньон</h3><span class="ld">Д38 · 7 апр</span></div>
+      <div class="wx">☀️ день +13° · ночь −3° <span class="note-x">высота ~2500 м, тепло одеться</span></div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Ранний выезд (день-трип ~1,5 ч), Sunrise Point</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Амфитеатр худу, тропа Navajo Loop</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Возврат; тёмное небо, звёзды</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-apr">
+    <img class="locimg" loading="lazy" alt="Хорсшу-Бенд" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Grand_Canyon_Horseshoe_Bend.jpg/960px-Grand_Canyon_Horseshoe_Bend.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Пейдж · Хорсшу-Бенд (база Б)</h3><span class="ld">Д39 · 8 апр</span></div>
+      <div class="wx">☀️ день +24° · ночь +8°</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Переезд в Пейдж</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Лейк-Пауэлл, лодочная прогулка</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Хорсшу-Бенд на закате (изгиб реки)</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-apr">
+    <img class="locimg" loading="lazy" alt="Антилопа-каньон" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/USA_Antelope-Canyon.jpg/960px-USA_Antelope-Canyon.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Антилопа-каньон</h3><span class="ld">Д40 · 9 апр</span></div>
+      <div class="wx">☀️ день +24° · ночь +8°</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Тур с гидом-навахо (лучший свет в каньоне) <span class="flag">🔴 бронь за недели</span></span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Волнистые стены песчаника, фото</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Отдых у озера Пауэлл</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-apr">
+    <img class="locimg" loading="lazy" alt="Долина Монументов" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Monument_Valley%2C_Utah%2C_USA_%2823611451292%29.jpg/960px-Monument_Valley%2C_Utah%2C_USA_%2823611451292%29.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Долина Монументов</h3><span class="ld">Д41 · 10 апр</span></div>
+      <div class="wx">☀️ день +23° · ночь +7°</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Джип-тур по земле навахо (Valley Drive — грунтовка)</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Знаменитые бьютты-«варежки», смотровые</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Закат над монументами → ночёвка у Гранд-Каньона</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-apr">
+    <img class="locimg" loading="lazy" alt="Гранд-Каньон" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Canyon_River_Tree_%28165872763%29.jpeg/960px-Canyon_River_Tree_%28165872763%29.jpeg">
+    <div class="locbody">
+      <div class="lochead"><h3>Гранд-Каньон · Южный край</h3><span class="ld">Д42–43 · 11–12 апр</span></div>
+      <div class="wx">☀️ день +16° · ночь −1° <span class="note-x">на краю каньона прохладно</span></div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Восход на Mather Point</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Тропа Bright Angel (частично), смотровые по краю <span class="flag">🔴 лоджи за 13 мес</span></span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Закат на Yavapai Point</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-apr">
+    <img class="locimg" loading="lazy" alt="Седона" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Cathedral_Rock_-_Sedona_AZ-1.jpg/960px-Cathedral_Rock_-_Sedona_AZ-1.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Седона</h3><span class="ld">Д44–45 · 13–14 апр</span></div>
+      <div class="wx">☀️ день +24° · ночь +7°</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Джип-тур по красным скалам</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Cathedral Rock, вортексы, галереи</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Spa/отдых → Д46 возврат в Вегас, перелёт в Сан-Диего</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-apr">
+    <img class="locimg" loading="lazy" alt="Сан-Диего, Ла-Хойя" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/La_Jolla_Shores_view_%28cropped%29.jpg/960px-La_Jolla_Shores_view_%28cropped%29.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>🌴 Сан-Диего</h3><span class="ld">Д47–50 · 16–19 апр · ★ якорь</span></div>
+      <div class="wx">☀️ день +20° · ночь +13° · мягко, океан рядом</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Зоопарк Сан-Диего (мирового уровня)</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Балбоа-парк, USS Midway, Леголенд (младшему)</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Пляж Ла-Хойя, морские котики, закат</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-apr">
+    <img class="locimg" loading="lazy" alt="Палм-Спрингс" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Palm_Springs_from_the_Museum_Trail.jpg/960px-Palm_Springs_from_the_Museum_Trail.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Палм-Спрингс</h3><span class="ld">Д51–52 · 20–21 апр · ★ передышка</span></div>
+      <div class="wx">☀️ день +31° · ночь +15° · жарко и сухо</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Бассейн, отдых у воды</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Канатка на гору Сан-Хасинто (наверху прохладно)</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Пустынный закат, ужин</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-apr">
+    <img class="locimg" loading="lazy" alt="Disneyland" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Sleeping_Beauty_Castle_-_February_2024.png/960px-Sleeping_Beauty_Castle_-_February_2024.png">
+    <div class="locbody">
+      <div class="lochead"><h3>⭐ Disneyland · Анахайм</h3><span class="ld">Д53–58 · 22–27 апр</span></div>
+      <div class="wx">☀️ день +23° · ночь +13°</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Открытие парка, популярные аттракционы <span class="flag">🔴 билеты+Genie＋ заранее</span></span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Disneyland + Disney California Adventure (2 дня), Universal (опц.)</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Парад и фейерверк над замком; затем лёгкий LA (Санта-Моника)</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MAY ===== -->
+  <div class="phase p-may"><span class="pname">Май · Калифорния + якорь-кэмп</span><span class="pdate">28 апр – 22 мая</span></div>
+
+  <div class="loc b-may">
+    <img class="locimg" loading="lazy" alt="Секвойи" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/General_Sherman_Tree_in_Sequoia_National_Park_-_June_2022.jpg/960px-General_Sherman_Tree_in_Sequoia_National_Park_-_June_2022.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>🌲 Sequoia / Kings Canyon</h3><span class="ld">Д59–60 · 28–29 апр</span></div>
+      <div class="wx">☀️ день +17° · ночь +3° · в верхах ещё снег</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Перелёт LA → Фресно, въезд в парк (Generals Highway)</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Giant Forest, дерево General Sherman (самое большое на планете)</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Лодж в горах</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-may">
+    <img class="locimg" loading="lazy" alt="Йосемити" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Tunnel_View%2C_Yosemite_Valley%2C_Yosemite_NP_-_Diliff.jpg/960px-Tunnel_View%2C_Yosemite_Valley%2C_Yosemite_NP_-_Diliff.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Йосемити</h3><span class="ld">Д61–63 · 30 апр – 2 мая</span></div>
+      <div class="wx">☀️ день +20° · ночь +3° <span class="note-x">пик водопадов; верхние дороги могут быть закрыты</span></div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Tunnel View, въезд в долину</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Водопады на пике — Yosemite Falls, Bridalveil; Mariposa Grove (секвойи)</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Mirror Lake, закат на El Capitan <span class="flag">🔴 лоджи за месяцы</span></span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-may">
+    <img class="locimg" loading="lazy" alt="Стэнфорд, Кремниевая долина" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Hoover_Tower_Stanford_January_2013.jpg/960px-Hoover_Tower_Stanford_January_2013.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>★★ Кремниевая долина · база кэмпа</h3><span class="ld">Д64–66 · 3–6 мая</span></div>
+      <div class="wx">☀️ день +22° · ночь +11° · Долина теплее и солнечнее SF</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Стэнфорд (Hoover Tower, сад Родена)</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Computer History Museum, кампусы Google/Apple</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Шопинг Stanford, ужины. С 7 мая — папа на кэмпе</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-may">
+    <img class="locimg" loading="lazy" alt="Сан-Франциско" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Golden_Gate_Bridge_as_seen_from_Battery_East.jpg/960px-Golden_Gate_Bridge_as_seen_from_Battery_East.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>★ Сан-Франциско · программа кэмпа</h3><span class="ld">Д67–71 · 7–11 мая</span></div>
+      <div class="wx">☀️ день +18° · ночь +11° · утренний туман, днём расходится</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Алькатрас <span class="flag">🔴 бронь за недели</span>, набережная</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Exploratorium, Fisherman's Wharf, морские львы Pier 39</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Мост Золотые Ворота на закате; др. дни — Монтерей/Кармел, Muir Woods, Напа</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-may">
+    <img class="locimg" loading="lazy" alt="17-Mile Drive, Монтерей" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/17-mile_drive_1.jpg/960px-17-mile_drive_1.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Монтерей · Кармел · 17-Mile Drive</h3><span class="ld">день в программе кэмпа</span></div>
+      <div class="wx">☀️ день +18° · ночь +10° · у воды ветрено, слои одежды</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Аквариум Монтерей-Бэй (один из лучших в мире)</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">17-Mile Drive (Lone Cypress, поля для гольфа на скалах)</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Кармел-бай-зе-Си, уютные галереи</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-may">
+    <img class="locimg" loading="lazy" alt="Биг-Сур" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Central_Californian_Coastline%2C_Big_Sur_-_May_2013.jpg/960px-Central_Californian_Coastline%2C_Big_Sur_-_May_2013.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>🚗 Биг-Сур (PCH на юг)</h3><span class="ld">Д74–76 · 14–16 мая</span></div>
+      <div class="wx">☀️ день +19° · ночь +10° · ясно (до летних туманов)</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Въезд с севера, мост Bixby Bridge</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">McWay Falls, Pfeiffer Beach <span class="flag">Highway 1 снова открыт целиком</span></span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Закат над океаном, ночёвка на побережье</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-may">
+    <img class="locimg" loading="lazy" alt="Hearst Castle" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Hearst_Castle_Casa_Grande_September_2012_panorama_2.jpg/960px-Hearst_Castle_Casa_Grande_September_2012_panorama_2.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Hearst Castle · Санта-Барбара</h3><span class="ld">Д77–79 · 17–19 мая</span></div>
+      <div class="wx">☀️ день +20° · ночь +9° · утром «May Gray», днём ясно</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Экскурсия в замок Hearst Castle (Сан-Симеон)</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Колония морских слонов, Морро-Бэй</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Набережная Санта-Барбары</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-may">
+    <img class="locimg" loading="lazy" alt="Лос-Анджелес" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Hollywood_sign_%288485145044%29.jpg/960px-Hollywood_sign_%288485145044%29.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Лос-Анджелес</h3><span class="ld">Д80–82 · 20–22 мая</span></div>
+      <div class="wx">☀️ день +23° · ночь +14°</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Голливуд, Walk of Fame, знак Hollywood</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Музей Getty, пляжи Венис/Санта-Моника</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Закат на пирсе. Д83–89 — оседлый буфер/отдых, учёба дочери</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== JUNE ===== -->
+  <div class="phase p-jun"><span class="pname">Июнь · север, финал</span><span class="pdate">30 мая – 4 июл</span></div>
+
+  <div class="loc b-jun">
+    <img class="locimg" loading="lazy" alt="Сиэтл" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Space_Needle_2011-07-04.jpg/960px-Space_Needle_2011-07-04.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>🌲 Сиэтл</h3><span class="ld">Д90–95 · 30 мая – 4 июн</span></div>
+      <div class="wx">☀️ день +19° · ночь +10° · подсыхает к лету</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Pike Place Market (рыбный рынок, первый Starbucks)</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Space Needle, MoPOP, Chihuly Garden; день-трип к г. Рейнир</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Паром по Puget Sound. Опц. Орегон/Портленд</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-jun">
+    <img class="locimg" loading="lazy" alt="Ванкувер" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Capilano_Suspension_Bridge%2C_Vancouver%2C_Canada_%28July_2016%29_1.jpg/960px-Capilano_Suspension_Bridge%2C_Vancouver%2C_Canada_%28July_2016%29_1.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>🇨🇦 Ванкувер</h3><span class="ld">Д96–98 · 5–7 июн</span></div>
+      <div class="wx">☀️ день +19° · ночь +12° <span class="note-x">🔴 граница Канады — нужна виза TRV</span></div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Стэнли-парк, набережная</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Capilano (подвесной мост), Grouse Mountain</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Granville Island, рынок</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-jun">
+    <img class="locimg" loading="lazy" alt="Сады Бутчарт, Виктория" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Lieu_historique_national_du_Canada_des_Jardins-Butchart_2012-09-15_18-27-50.jpg/960px-Lieu_historique_national_du_Canada_des_Jardins-Butchart_2012-09-15_18-27-50.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Виктория (остров Ванкувер)</h3><span class="ld">Д99–101 · 8–10 июн</span></div>
+      <div class="wx">☀️ день +18° · ночь +10°</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Паром на остров</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Сады Бутчарт, английский колорит города</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Наблюдение за китами (косатки), гавань. Д102–110 — буфер перед Скалистыми</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-jun">
+    <img class="locimg" loading="lazy" alt="Лейк-Луиз, Банф" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Lake_Louise_17092005.jpg/960px-Lake_Louise_17092005.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>🏔 Банф · Лейк-Луиз</h3><span class="ld">Д111–113 · 20–22 июн</span></div>
+      <div class="wx">☀️ день +18° · ночь +5° <span class="note-x">озёра бирюзовые только со 2-й пол. июня</span></div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Лейк-Луиз, каноэ по бирюзовой воде</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Морейн-Лейк, гондола Банфа</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Горячие источники Банфа</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-jun">
+    <img class="locimg" loading="lazy" alt="Icefields Parkway, Джаспер" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Athabasca_Glacier_on_the_Columbia_Icefield.jpg/960px-Athabasca_Glacier_on_the_Columbia_Icefield.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Icefields Parkway · Джаспер</h3><span class="ld">Д114–117 · 23–26 июн</span></div>
+      <div class="wx">☀️ день +19° · ночь +6°</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Дорога Icefields Parkway (одна из красивейших в мире)</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Ледник Колумбия (Athabasca), водопады</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Озеро Малайн, фуникулёр Джаспера → обратно к Калгари</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-jun">
+    <img class="locimg" loading="lazy" alt="Анкоридж" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Anchorage%2C_Alaska_skyline.jpg/960px-Anchorage%2C_Alaska_skyline.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>🏔 Анкоридж (Аляска)</h3><span class="ld">Д118–119 · 27–28 июн</span></div>
+      <div class="wx">☀️ день +18° · ночь +10° · светло ~19 ч в сутки</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Прилёт через Сиэтл, заселение</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Рынок, музей Аляски, тропа вдоль залива</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Длинный полярный вечер</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-jun">
+    <img class="locimg" loading="lazy" alt="Денали" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Wonder_Lake_and_Denali.jpg/960px-Wonder_Lake_and_Denali.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Денали</h3><span class="ld">Д120–122 · 29 июн – 1 июл</span></div>
+      <div class="wx">☀️ день +18° · ночь +5°</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Поезд Alaska Railroad GoldStar (стеклянный купол)</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Автобус-тур по дороге парка — медведи, лоси, карибу <span class="flag">🔴 2027 — реоткрытие дороги, бронь в день старта продаж</span></span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Лодж у входа в парк</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc b-jun">
+    <img class="locimg" loading="lazy" alt="Кенай-фьорды, Сьюард" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kenai_Fjords_coast.jpg/960px-Kenai_Fjords_coast.jpg">
+    <div class="locbody">
+      <div class="lochead"><h3>Кенай-фьорды · Сьюард · ФИНАЛ</h3><span class="ld">Д123–125 · 2–4 июл</span></div>
+      <div class="wx">☀️ день +15° · ночь +9° · прохладно у воды</div>
+      <div class="parts">
+        <div class="part"><span class="pt">🌅 Утро</span><span class="pv">Морской тур по фьордам из Сьюарда</span></div>
+        <div class="part"><span class="pt">☀️ День</span><span class="pv">Горбачи и косатки, ледники, тупики</span></div>
+        <div class="part"><span class="pt">🌙 Вечер</span><span class="pv">Анкоридж → дом. Финал большого тура (4 июля — символично)</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <b>План по дням с фото, погодой и активностями утро/день/вечер.</b> Погода — <b>средняя норма сезона</b> (за многие годы), не прогноз: фактические значения года будут отличаться, в горах и на высоте холоднее, ночи прохладные. Даты — ориентир от якоря 7–11 мая (±дни нормальны); тур ~118 дней (8 мар → 4 июл). Брони, визы, цены и бюджет — см. <a href="usa_north_america_route_2027.html">каркас (обзор)</a>. 🔴 Жёсткое: виза Канады TRV до дек 2026, лоджи Гранд-Каньона за 13 мес, автобусы Денали в день старта продаж. Фотографии — Wikimedia Commons (свободные лицензии).
+  </div>
+
+</div>
+</body>
+</html>

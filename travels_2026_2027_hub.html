@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Путешествия 2026–2027 — навигация</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F6F3EC; --ink:#1F2A27; --muted:#6E6E64; --line:#E2DCCE;
+    --green:#2E5D4B; --green-soft:#EAF1ED; --gold:#B8893A; --gold-soft:#F6EEDD;
+    --card:#FFFFFF; --shadow:0 1px 2px rgba(31,42,39,.05),0 8px 24px rgba(31,42,39,.06);
+    --euro:#C2683B; --uk:#2E5D4B; --nz:#15607A; --usa:#3550A0;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px 72px}
+  a{color:var(--green)}
+  header.hero{max-width:980px;margin:0 auto;padding:48px 20px 8px}
+  .kicker{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(34px,5.4vw,56px);line-height:1.03;margin:.2em 0 .12em}
+  .sub{font-size:15.5px;color:var(--muted);max-width:680px}
+  /* timeline */
+  .tl-wrap{margin:30px 0 6px}
+  .tl-lab{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+  .timeline{display:grid;grid-template-columns:repeat(13,1fr);gap:4px;align-items:center}
+  .tl-month{grid-row:1;font-size:11px;text-align:center;color:var(--muted);padding-bottom:2px}
+  .tl-bar{grid-row:2;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:9px;height:38px;color:#fff;font-weight:600;font-size:12.5px;text-decoration:none;white-space:nowrap;overflow:hidden;box-shadow:var(--shadow)}
+  .tl-bar:hover{filter:brightness(1.06)}
+  .tl-gap{grid-row:2;height:38px;border-radius:9px;border:1px dashed var(--line)}
+  /* cards */
+  .cards{margin-top:34px;display:flex;flex-direction:column;gap:18px}
+  .tcard{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .tband{height:96px;display:flex;align-items:flex-end;padding:14px 20px;color:#fff;
+    font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:600;box-shadow:inset 0 -44px 60px rgba(0,0,0,.20)}
+  .tbody{padding:16px 20px 20px}
+  .meta{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:10px}
+  .chip{font-size:12.5px;font-weight:600;background:var(--green-soft);border:1px solid #d9e6df;border-radius:999px;padding:4px 11px;color:#27483a}
+  .chip.dim{background:#fff;border-color:var(--line);color:var(--muted);font-weight:500}
+  .route{font-size:14.5px;color:#3a3a33;margin:2px 0 4px}
+  .route b{color:var(--ink)}
+  .status{font-size:13.5px;color:var(--muted);margin-top:6px}
+  .status b{color:var(--ink)}
+  .actions{margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+  .open-btn{display:inline-flex;align-items:center;gap:7px;color:#fff;font-weight:600;font-size:14.5px;text-decoration:none;border-radius:999px;padding:10px 20px}
+  .open-btn:hover{filter:brightness(1.07)}
+  .sublinks{font-size:13px;color:var(--muted)}
+  .sublinks a{font-weight:600;text-decoration:none;border-bottom:1px solid #cdd8d3}
+  .sublinks a:hover{border-bottom-color:var(--green)}
+  .note{margin-top:30px;font-size:13.5px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;color:#41413a}
+  .note b{color:var(--ink)}
+  .foot{margin-top:26px;text-align:center;font-size:12.5px;color:var(--muted)}
+  @media(max-width:620px){.timeline{display:flex;flex-direction:column;gap:8px}.tl-bar{width:100%}.tl-gap{display:none}.tl-month{display:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="kicker">Семейные путешествия · 2026–2027</div>
+  <h1>Наши путешествия</h1>
+  <p class="sub">Навигация по всем поездкам года. Нажмите на полоску в таймлайне или кнопку в карточке — откроется полный план поездки.</p>
+
+  <div class="tl-wrap">
+    <div class="tl-lab">Таймлайн · июнь 2026 → июнь 2027</div>
+    <div class="timeline">
+      <div class="tl-month" style="grid-column:1">июн</div>
+      <div class="tl-month" style="grid-column:2">июл</div>
+      <div class="tl-month" style="grid-column:3">авг</div>
+      <div class="tl-month" style="grid-column:4">сен</div>
+      <div class="tl-month" style="grid-column:5">окт</div>
+      <div class="tl-month" style="grid-column:6">ноя</div>
+      <div class="tl-month" style="grid-column:7">дек</div>
+      <div class="tl-month" style="grid-column:8">янв</div>
+      <div class="tl-month" style="grid-column:9">фев</div>
+      <div class="tl-month" style="grid-column:10">мар</div>
+      <div class="tl-month" style="grid-column:11">апр</div>
+      <div class="tl-month" style="grid-column:12">май</div>
+      <div class="tl-month" style="grid-column:13">июн</div>
+      <a class="tl-bar" style="grid-column:1/3;background:var(--euro)" href="https://eurotrip-2026-434.netlify.app" target="_blank" rel="noopener">🌍 Евротур</a>
+      <a class="tl-bar" style="grid-column:3/4;background:var(--uk)" href="https://uk-family-route-2026.netlify.app" target="_blank" rel="noopener">🇬🇧 UK</a>
+      <div class="tl-gap" style="grid-column:4/6"></div>
+      <a class="tl-bar" style="grid-column:6/11;background:var(--nz)" href="https://nz-pacific-family-2027-29844.netlify.app" target="_blank" rel="noopener">🏝️ NZ + Полинезия + 🧊 Антарктида</a>
+      <a class="tl-bar" style="grid-column:11/14;background:var(--usa)" href="usa_north_america_route_2027.html">🇺🇸 США + Сев. Америка</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="cards">
+
+    <!-- EUROTRIP -->
+    <div class="tcard">
+      <div class="tband" style="background:linear-gradient(120deg,#C2683B,#8f471f)">🌍 Большой евротур</div>
+      <div class="tbody">
+        <div class="meta">
+          <span class="chip">12 июня – 16 июля 2026</span>
+          <span class="chip dim">35 дней</span>
+          <span class="chip dim">Daniyar + Alina + Aisafi (8)</span>
+        </div>
+        <div class="route"><b>Тбилиси → Крит → Копенгаген → Париж → Норвегия (фьорды) → Исландия → Франкфурт</b></div>
+        <div class="status"><b>Статус:</b> ближайшая поездка. Куплено: рейсы Алматы→Тбилиси→Крит, жильё Тбилиси. Осталось: вилла на Крите, круиз Балос, рейс Крит→Париж, этапы Норвегия/Исландия.</div>
+        <div class="actions">
+          <a class="open-btn" style="background:var(--euro)" href="https://eurotrip-2026-434.netlify.app" target="_blank" rel="noopener">Открыть план →</a>
+          <span class="sublinks">ещё: <a href="https://eurotrip-2026-434.netlify.app/eurotrip_2026_booking_options.html" target="_blank" rel="noopener">цены и брони</a> · <a href="https://eurotrip-2026-434.netlify.app/eurotrip_norway_final_plan.html" target="_blank" rel="noopener">Норвегия</a></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- UK -->
+    <div class="tcard">
+      <div class="tband" style="background:linear-gradient(120deg,#2E5D4B,#16463a)">🇬🇧 Великобритания</div>
+      <div class="tbody">
+        <div class="meta">
+          <span class="chip">1–18 августа 2026</span>
+          <span class="chip dim">17 ночей</span>
+          <span class="chip dim">2 взр + дети 9 и 18</span>
+        </div>
+        <div class="route"><b>Лондон → Бат/Котсуолдс → Озёрный край → Йорк → Эдинбург → Хайлендс</b> (поезд + авто-кольцо, финиш Шотландия)</div>
+        <div class="status"><b>Статус:</b> маршрут готов и проверен; виза UK есть. Осталось брони (Эдинбург Fringe, перелёты, студия Гарри Поттера, поезд Jacobite).</div>
+        <div class="actions">
+          <a class="open-btn" style="background:var(--uk)" href="https://uk-family-route-2026.netlify.app" target="_blank" rel="noopener">Открыть маршрут →</a>
+          <span class="sublinks">ещё: <a href="https://uk-family-route-2026.netlify.app/uk_route_picker.html" target="_blank" rel="noopener">выборщик вариантов</a></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- NZ -->
+    <div class="tcard">
+      <div class="tband" style="background:linear-gradient(120deg,#15607A,#0d4254)">🧊 NZ + Полинезия + Антарктида</div>
+      <div class="tbody">
+        <div class="meta">
+          <span class="chip">ноябрь 2026 – март 2027</span>
+          <span class="chip dim">3 континента · ядро — Антарктида (фев)</span>
+          <span class="chip dim">2 взр + дети 9 и 18 · премиум</span>
+        </div>
+        <div class="route"><b>Фиджи → Новая Зеландия (оба острова) → Бора-Бора + Тикехау (Новый год) → Антарктида → Патагония → Буэнос-Айрес → дом</b> (виллы на воде в Полинезии; февральская Антарктида — кульминация, Патагония — после неё)</div>
+        <div class="status"><b>Статус:</b> пересобран под февральскую Антарктиду (ресёрч + критик). 🔴 Срочное №1: каюта антарктического fly-cruise на февраль (семейных всего ~2 на рейс), затем Бора-Бора+Тикехау. Визы: NZ многократная + франц. (Полинезия) + Чили + Фиджи eVisa; Аргентина — без визы.</div>
+        <div class="actions">
+          <a class="open-btn" style="background:var(--nz)" href="https://nz-pacific-family-2027-29844.netlify.app" target="_blank" rel="noopener">Открыть мастер-план →</a>
+          <span class="sublinks">ещё: <a href="https://nz-pacific-family-2027-29844.netlify.app/antarctica_southamerica_2027.html" target="_blank" rel="noopener">Антарктида + Южная Америка</a> · <a href="https://nz-pacific-family-2027-29844.netlify.app/patagonia_family_route_2027.html" target="_blank" rel="noopener">Патагония по дням</a> · <a href="https://nz-pacific-family-2027-29844.netlify.app/overwater_villas_comparison.html" target="_blank" rel="noopener">виллы</a> · <a href="https://nz-pacific-family-2027-29844.netlify.app/nz_family_route_2027.html" target="_blank" rel="noopener">NZ по дням</a></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- USA -->
+    <div class="tcard">
+      <div class="tband" style="background:linear-gradient(120deg,#3550A0,#23306b)">🇺🇸 США + Северная Америка</div>
+      <div class="tbody">
+        <div class="meta">
+          <span class="chip">март – июнь 2027</span>
+          <span class="chip dim">~17 недель · дуга юг→север</span>
+          <span class="chip dim">2 взр + дети ~10 и ~19 · премиум</span>
+        </div>
+        <div class="route"><b>Восток (NY/DC) → Карибы → Мексика → Юго-Запад (нацпарки) → Калифорния (★ кэмп 7–11 мая) → Канада → Аляска</b> (мега-тур по погоде; финал — Аляска, год реоткрытия дороги Денали)</div>
+        <div class="status"><b>Статус:</b> черновой каркас готов (ресёрч с источниками + критик-проверка). 🔴 Срочное: виза Канады TRV до декабря 2026 + страховка с медициной США. Виза США есть. Бюджет ~$100–130k (без входных билетов).</div>
+        <div class="actions">
+          <a class="open-btn" style="background:var(--usa)" href="usa_north_america_route_2027.html">Открыть каркас →</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="note">
+    <b>Как это работает:</b> каждая поездка — отдельный сайт с полным планом (маршрут, цены, брони, виллы, визы). Этот хаб — общая точка входа: открыл одну ссылку и переходишь к любому путешествию. Исходные HTML-файлы всех поездок продублированы в Google Drive «Travel Projects 2026-2027» (бэкап + редактируемые заметки).
+  </div>
+
+  <p class="foot">Путешествия 2026–2027 · навигация · 4 поездки · обновлено 15 июня 2026</p>
+
+</div>
+</body>
+</html>

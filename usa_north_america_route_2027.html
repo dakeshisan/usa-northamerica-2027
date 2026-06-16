@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Северная Америка + Карибы 2027 — семейный мега-тур</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sand:#F4E7CE; --cream:#FAF6EE; --coral:#FF7A59; --teal:#16B8A6;
+  --canyon:#E0794A; --gold:#D9A441; --leaf:#3FA66A;
+  --ice:#8FC5E8; --blue:#2F6FB0; --navy:#1E3A5F; --slate:#5B6B7B;
+  --ink:#23262B; --muted:#717784; --line:#E7E0D2;
+  --ok:#1E9E6A; --okbg:#E6F6EE; --warn:#C7472B; --warnbg:#FBEAE5;
+  --card:#FFFFFF; --shadow:0 6px 22px rgba(30,40,60,.08),0 2px 6px rgba(30,40,60,.05);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:Manrope,system-ui,sans-serif;color:var(--ink);
+  background:linear-gradient(180deg,#FFF7EC 0%,var(--cream) 22%,#F2F4F3 70%,#EAF1F6 100%);
+  line-height:1.55;-webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px}
+a{color:var(--blue);text-decoration:none}
+.topnav{padding:16px 0 0}
+.topnav a{font-size:13px;color:var(--slate);font-weight:600}
+.topnav a:hover{color:var(--navy)}
+
+/* HERO */
+.hero{position:relative;margin:14px 0 8px;padding:34px 28px 30px;border-radius:22px;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#FF8A5B 0%,#F26A6A 32%,#17B5A4 100%);box-shadow:var(--shadow)}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(120% 120% at 90% -10%,rgba(255,255,255,.28),transparent 55%)}
+.hero>*{position:relative}
+.hero .kick{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.92}
+.hero h1{font-family:Fraunces,serif;font-weight:600;font-size:clamp(28px,6.4vw,46px);line-height:1.05;margin:8px 0 6px}
+.hero .sub{font-size:clamp(14px,2.6vw,17px);font-weight:500;opacity:.96;max-width:640px}
+.anchor-chip{display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:rgba(255,255,255,.18);
+  border:1px solid rgba(255,255,255,.42);backdrop-filter:blur(4px);padding:9px 14px;border-radius:999px;font-weight:700;font-size:13.5px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.meta-row span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);padding:5px 11px;border-radius:999px;font-size:12.5px;font-weight:600}
+
+/* LEGEND */
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;margin:18px 2px 6px;font-size:12.5px;color:var(--muted);font-weight:600}
+.legend b{color:var(--ink)}
+
+/* SECTION TITLES */
+.block-title{font-family:Fraunces,serif;font-weight:600;font-size:clamp(20px,4vw,27px);margin:34px 0 4px;display:flex;align-items:center;gap:10px}
+.block-sub{color:var(--muted);font-size:14px;margin:0 0 14px}
+
+/* TIMELINE */
+.tl{position:relative;margin:8px 0 8px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:3px;border-radius:3px;
+  background:linear-gradient(180deg,#9AA6B2,#FF8A5B 14%,#E0794A 38%,#D9A441 56%,#3FA66A 66%,#2F6FB0 84%,#1E3A5F)}
+.period{position:relative;margin:0 0 6px}
+.period-tag{position:relative;display:inline-flex;align-items:center;gap:9px;margin:18px 0 12px;font-weight:800;
+  font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.period-tag .dot{position:absolute;left:-26px;width:17px;height:17px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px rgba(0,0,0,.06)}
+.t-prologue{color:#5B6B7B}.t-prologue .dot{background:#9AA6B2}
+.t-mar{color:#D8593C}.t-mar .dot{background:var(--coral)}
+.t-apr{color:#C2632F}.t-apr .dot{background:var(--canyon)}
+.t-may{color:#2E8F57}.t-may .dot{background:var(--leaf)}
+.t-jun{color:#235C92}.t-jun .dot{background:var(--blue)}
+
+.card{background:var(--card);border-radius:16px;padding:16px 17px;margin:0 0 12px;box-shadow:var(--shadow);border-left:5px solid var(--line)}
+.card.b-prologue{border-left-color:#9AA6B2}
+.card.b-mar{border-left-color:var(--coral)}
+.card.b-apr{border-left-color:var(--canyon)}
+.card.b-may{border-left-color:var(--leaf)}
+.card.b-jun{border-left-color:var(--blue)}
+.card-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.num{font-family:Fraunces,serif;font-size:15px;font-weight:600;color:var(--muted);min-width:22px}
+.card h3{font-size:17px;font-weight:800;margin:0;flex:1}
+.days{font-size:12.5px;font-weight:700;color:var(--navy);background:#EEF3F7;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0 4px}
+.tag{font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:6px;background:#F1EEE6;color:#6B6151}
+.tag.anchor{background:#FFF1DA;color:#A9701A}
+.tag.road{background:#EAF3FB;color:#2E6394}
+.tag.city{background:#F0EBF6;color:#6B4E97}
+.tag.park{background:#E9F5EC;color:#2E7D4F}
+.tag.rest{background:#FDEEE9;color:#C0603F}
+.visa{font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:6px}
+.visa.ok{background:var(--okbg);color:var(--ok)}
+.visa.trv{background:var(--warnbg);color:var(--warn)}
+.card p{margin:7px 0 0;font-size:14px}
+.card .lab{font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-right:5px}
+.house,.book{font-size:13px;margin-top:8px;color:#3C4350}
+.book{color:#8A5A12}
+.flag{display:inline-block;background:var(--warnbg);color:var(--warn);font-weight:700;font-size:12.5px;padding:2px 7px;border-radius:5px}
+
+/* BLOCKERS */
+.blockers{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.bk{background:#fff;border-radius:14px;padding:15px;box-shadow:var(--shadow);border-top:4px solid var(--warn)}
+.bk.school{border-top-color:var(--gold)}
+.bk h4{margin:0 0 6px;font-size:15px;font-weight:800}
+.bk p{margin:0;font-size:13px;color:#46505C}
+
+/* BUDGET */
+.budget{background:#fff;border-radius:16px;padding:18px 18px 12px;box-shadow:var(--shadow)}
+.brow{display:flex;align-items:center;gap:12px;margin:0 0 11px;font-size:13.5px}
+.brow .bname{flex:0 0 42%;font-weight:600}
+.brow .bbar{flex:1;height:12px;border-radius:7px;background:#EFEAE0;overflow:hidden}
+.brow .bbar i{display:block;height:100%;border-radius:7px;background:linear-gradient(90deg,#FF8A5B,#16B8A6)}
+.brow .bval{flex:0 0 90px;text-align:right;font-weight:700;color:var(--navy);font-size:12.5px}
+.btotal{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--line);margin-top:6px;padding-top:12px}
+.btotal b{font-family:Fraunces,serif;font-size:21px;font-weight:600}
+.bnote{font-size:12px;color:var(--muted);margin:8px 0 2px}
+
+/* CHECKLIST */
+.chk details{background:#fff;border-radius:13px;box-shadow:var(--shadow);margin:0 0 10px;overflow:hidden}
+.chk summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:800;font-size:14.5px;display:flex;align-items:center;gap:10px}
+.chk summary::-webkit-details-marker{display:none}
+.chk summary .when{font-size:11.5px;font-weight:700;color:#fff;background:var(--navy);padding:3px 9px;border-radius:999px}
+.chk summary .when.now{background:var(--warn)}
+.chk summary .chev{margin-left:auto;color:var(--muted);transition:transform .2s}
+.chk details[open] summary .chev{transform:rotate(90deg)}
+.chk ul{margin:0;padding:2px 18px 16px 40px;font-size:13.5px;color:#3C4350}
+.chk li{margin:5px 0}
+
+/* FOOTER */
+footer{margin:30px 0 50px;padding:18px;background:#1E3A5F;color:#C6D4E2;border-radius:16px;font-size:12px;line-height:1.6}
+footer b{color:#fff}
+
+@media(max-width:680px){
+  .hero{padding:26px 18px}
+  .blockers{grid-template-columns:1fr}
+  .brow .bname{flex-basis:50%}
+  .brow .bval{flex-basis:74px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topnav"><a href="travels_2026_2027_hub.html">← Все поездки 2026–2027</a> &nbsp;·&nbsp; <a href="usa_north_america_daily_2027.html">План по дням →</a></div>
+
+  <header class="hero">
+    <div class="kick">Семейный мега-тур · март–июнь 2027</div>
+    <h1>Северная Америка<br>+ Карибы 2027</h1>
+    <div class="sub">~17 недель, дуга «юг → север» по погоде. 2 взрослых + дети ~10 и ~19 (онлайн-школа). Premium, режим бюджета ~$100–130k.</div>
+    <div class="anchor-chip">★ Жёсткий якорь: бизнес-кэмп, Кремниевая долина, 7–11 мая</div>
+    <div class="meta-row">
+      <span>🛂 Виза США B1/B2 есть</span>
+      <span>🌡 Тепло в начале, север в конце</span>
+      <span>🏝 Карибы → 🏜 пустыни → 🌲 Калифорния → 🏔 Аляска</span>
+    </div>
+  </header>
+
+  <div class="legend">
+    <span>★ <b>оседлый якорь</b> — стоим 6–10 ночей, отдых/учёба</span>
+    <span>🔴 <b>блокер-действие</b></span>
+    <span><b>US-виза ✅</b> — въезд по имеющейся визе</span>
+    <span><b>🔴 TRV</b> — нужна отдельная виза</span>
+  </div>
+
+  <h2 class="block-title">🗺 Маршрут по периодам</h2>
+  <p class="block-sub">Логика дуги: жаркий юг и Карибы — в марте (до сезона ураганов и жары); Калифорния-водопады — в мае; горы Канады и Аляска — в июне, когда сходит снег и открываются дороги.</p>
+
+  <div class="tl">
+
+    <!-- PROLOGUE -->
+    <div class="period">
+      <div class="period-tag t-prologue"><span class="dot"></span>Пролог · ≈26 фев – 4 мар</div>
+      <div class="card b-prologue">
+        <div class="card-head"><span class="num">0</span><h3>Восток США — Нью-Йорк + Вашингтон</h3><span class="days">5–6 дн</span></div>
+        <div class="tags"><span class="tag city">города · пролог</span><span class="visa ok">US-виза ✅</span></div>
+        <p><span class="lab">что</span>По пути из Алматы через восточный хаб (без зигзага в середине тура). Нью-Йорк 3н — Манхэттен, музеи, статуя Свободы; Вашингтон 2н — Смитсоновские музеи (бесплатно), Капитолий, мемориалы. Дальше перелёт на юг к Карибам через Майами.</p>
+        <div class="house"><span class="lab">жильё</span>4★ Манхэттен ~$350–500/н · Вашингтон ~$250–350/н</div>
+      </div>
+    </div>
+
+    <!-- MARCH -->
+    <div class="period">
+      <div class="period-tag t-mar"><span class="dot"></span>Март · юг, тепло</div>
+
+      <div class="card b-mar">
+        <div class="card-head"><span class="num">1</span><h3>Карибы — Теркс-и-Кайкос (Grace Bay)</h3><span class="days">6–7 дн</span></div>
+        <div class="tags"><span class="tag anchor">★ якорь-отдых</span><span class="visa ok">US-виза ✅</span></div>
+        <p><span class="lab">что</span>Старт-релакс и адаптация джетлага (разница с Алматы 9–11 ч — первые дни просто пляж). Бирюзовый мелкий пляж без волн — идеален 10-летнему; снорклинг и катамаран — для старшей.</p>
+        <div class="house"><span class="lab">жильё</span>Режим экономии: 4★ резорт/апарт на Grace Bay ~$450–650/н (The Sands, Ocean Club) или вилла с кухней — вместо топ-вилл $1400+. Перелёт: прямой Майами→PLS 2 ч.</div>
+      </div>
+
+      <div class="card b-mar">
+        <div class="card-head"><span class="num">2</span><h3>Мексика — Ривьера-Майя</h3><span class="days">7 дн</span></div>
+        <div class="tags"><span class="tag anchor">★ якорь</span><span class="visa ok">US→безвиз 180 дн ✅</span></div>
+        <p><span class="lab">что</span>Тулум, Чичен-Ица (день-трип, ранний выезд), сеноты, пирамида Коба, эко-парки Xcaret / Xel-Há. Вилла или апарт с кухней. <span class="flag">⚠️ жёстко в марте — с апреля начинается саргассум (водоросли)</span></p>
+        <div class="house"><span class="lab">жильё</span>Апарт Плая-дель-Кармен ~$200–350/н или Hotel Xcaret (all-fun-inclusive, входы в парки) ~$600–900/н. Перелёт: Теркс→Канкун через Майами (прямого нет).</div>
+      </div>
+
+      <div class="card b-mar">
+        <div class="card-head"><span class="num">3</span><h3>Мехико</h3><span class="days">3–4 дн</span></div>
+        <div class="tags"><span class="tag city">город · культура</span><span class="visa ok">US→безвиз ✅</span></div>
+        <p><span class="lab">что</span>Пирамиды Теотиуакан, Нац. музей антропологии (один из лучших в мире — системно закрывает майя/ацтеков), замок Чапультепек, KidZania для младшего.</p>
+        <div class="house"><span class="lab">жильё</span>4★ Поланко/Кондеса ~$150–250/н. Перелёт: Канкун→Мехико 2,5 ч; далее Мехико→Лас-Вегас через US-хаб.</div>
+      </div>
+    </div>
+
+    <!-- APRIL -->
+    <div class="period">
+      <div class="period-tag t-apr"><span class="dot"></span>Апрель · пустыни + юг Калифорнии</div>
+
+      <div class="card b-apr">
+        <div class="card-head"><span class="num">4</span><h3>Юго-Запад — Гранд-кольцо от Лас-Вегаса</h3><span class="days">8–9 дн</span></div>
+        <div class="tags"><span class="tag park">парки · роуд-трип</span><span class="visa ok">US-виза ✅</span></div>
+        <p><span class="lab">что</span>На <b>2 базах</b> (не 6 отелей). База А: Спрингдейл — Зайон (шаттл) + день-трип Брайс-Каньон, 3–4н. База Б: Пейдж/Седона — Антилопа-каньон (гид навахо), Хорсшу-Бенд, Гранд-Каньон Южный край, Долина Монументов (джип-тур), 4–5н. Долина Смерти — опционально, только самое начало апреля и утром (жара +35–40°C с ребёнком на грани).</p>
+        <div class="house"><span class="lab">жильё</span>Лоджи парков + 3–4★ ~$200–300/н. Авто: SUV из Лас-Вегаса (LAS).</div>
+        <div class="book"><span class="lab">бронь</span>лоджи Гранд-Каньона (за 13 мес!) · гид Антилопа-каньон</div>
+      </div>
+
+      <div class="card b-apr">
+        <div class="card-head"><span class="num">5</span><h3>Юг Калифорнии — Сан-Диего / Палм-Спрингс + Анахайм</h3><span class="days">5–6 дн</span></div>
+        <div class="tags"><span class="tag anchor">★ якорь-передышка</span><span class="visa ok">US-виза ✅</span></div>
+        <p><span class="lab">что</span>Передышка перед маем (бассейны, отдых). ⭐ Disneyland + Disney California Adventure (2 дня) + Universal (опц.). Сан-Диего — зоопарк, пляжи, USS Midway.</p>
+        <div class="house"><span class="lab">жильё</span>Резорт с бассейном ~$250–400/н.</div>
+        <div class="book"><span class="lab">бронь</span>билеты Disneyland заранее</div>
+      </div>
+    </div>
+
+    <!-- MAY -->
+    <div class="period">
+      <div class="period-tag t-may"><span class="dot"></span>Май · Калифорния + якорь-кэмп</div>
+
+      <div class="card b-may">
+        <div class="card-head"><span class="num">6</span><h3>Йосемити</h3><span class="days">2–3 дн</span></div>
+        <div class="tags"><span class="tag park">парк</span><span class="visa ok">US-виза ✅</span></div>
+        <p><span class="lab">что</span>ПИК водопадов — Yosemite Falls, Bridalveil на максимуме снеготаяния в мае. <span class="flag">⚠️ верхние дороги (Glacier Point / Tioga Pass) в нач. мая ещё могут быть закрыты — план вокруг долины</span></p>
+        <div class="house"><span class="lab">жильё</span>Yosemite Valley Lodge / Ahwahnee (бронь сильно заранее) или Mariposa. Прилёт SFO/SJC → ~4 ч до парка.</div>
+      </div>
+
+      <div class="card b-may">
+        <div class="card-head"><span class="num">7</span><h3>★★ Кэмп Кремниевая долина + Bay Area</h3><span class="days">7–10 дн</span></div>
+        <div class="tags"><span class="tag anchor">★★ жёсткий якорь · 7–11 мая</span><span class="visa ok">US-виза ✅</span></div>
+        <p><span class="lab">что</span>База Пало-Альто/Менло-Парк. <b>Семейная программа, пока папа на кэмпе:</b> День 1 — Сан-Франциско (Алькатрас — бронь!, Exploratorium, мост Золотые Ворота); День 2 — Монтерей + Кармел + 17-Mile Drive (аквариум мирового уровня); День 3 — Стэнфорд + Computer History Museum + кампусы Долины; День 4 — Muir Woods (секвойи, бронь парковки) или Напа / Санта-Круз.</p>
+        <div class="house"><span class="lab">жильё</span>Rosewood Sand Hill (premium) или резиденции-апартаменты / Four Seasons (режим экономии) ~$400–550/н. Аэропорт SJC (ближе к Долине, чем SFO).</div>
+        <div class="book"><span class="lab">бронь</span>Алькатрас (раскупают за недели)</div>
+      </div>
+
+      <div class="card b-may">
+        <div class="card-head"><span class="num">8</span><h3>PCH на юг + Sequoia → Лос-Анджелес</h3><span class="days">7–8 дн</span></div>
+        <div class="tags"><span class="tag road">роуд-трип</span><span class="visa ok">US-виза ✅</span></div>
+        <p><span class="lab">что</span>После 11 мая, строго с севера на юг по океанской полосе: Биг-Сур (Bixby Bridge, McWay Falls — Highway 1 снова открыт целиком с 2026), Hearst Castle (Сан-Симеон), Морро-Бэй, Санта-Барбара → Лос-Анджелес. Плюс секвойи-гиганты Sequoia / Kings Canyon (1–2н).</p>
+        <div class="house"><span class="lab">жильё</span>Бутик / 3–4★ по пути ~$250–400/н.</div>
+      </div>
+    </div>
+
+    <!-- JUNE -->
+    <div class="period">
+      <div class="period-tag t-jun"><span class="dot"></span>Июнь · север, финал</div>
+
+      <div class="card b-jun">
+        <div class="card-head"><span class="num">9</span><h3>Восстановительный буфер</h3><span class="days">4–6 дн</span></div>
+        <div class="tags"><span class="tag rest">пауза</span></div>
+        <p><span class="lab">что</span>Начало июня: отдых, учёба дочери, перегруппировка перед северным финалом (LA или Bay Area). Воздух в графике — не галоп.</p>
+      </div>
+
+      <div class="card b-jun">
+        <div class="card-head"><span class="num">10</span><h3>Канада — Банф / Джаспер</h3><span class="days">5–6 дн</span></div>
+        <div class="tags"><span class="tag park">★ горы · 2-я пол. июня</span><span class="visa trv">🔴 нужна виза TRV</span></div>
+        <p><span class="lab">что</span>После ~20 июня — озёра уже бирюзовые (раньше лёд). Лейк-Луиз, Морейн-Лейк, Icefields Parkway до Джаспера. Хаб: Калгари (YYC) → 1,5 ч авто (в Банфе аэропорта нет).</p>
+        <div class="house"><span class="lab">жильё</span>Fairmont Chateau / Banff Springs (premium ~$700–1200) или Post Hotel / лоджи (режим ~$400–600/н). Перелёт: LA/Сиэтл→Калгари.</div>
+        <div class="book"><span class="lab">бронь</span><span class="flag">🔴 виза Канады TRV — подать до декабря 2026</span></div>
+      </div>
+
+      <div class="card b-jun">
+        <div class="card-head"><span class="num">11</span><h3>Аляска — ФИНАЛ</h3><span class="days">7–8 дн</span></div>
+        <div class="tags"><span class="tag park">кульминация</span><span class="visa ok">US-виза ✅</span></div>
+        <p><span class="lab">что</span>Анкоридж (хаб) → Денали 2–3н (автобус по дороге парка — 2027 = реоткрытие дороги Денали; поезд Alaska Railroad GoldStar со стеклянным куполом) → Кенай-фьорды / Сьюард 2н (морской тур — в июне горбачи + косатки) → Анкоридж. <span class="flag">⚠️ план Б: если дорога Денали сдвинется (первый сезон) — Кенай-фьорды самодостаточны</span></p>
+        <div class="house"><span class="lab">жильё</span>Анкоридж 4★ + Денали-лоджи + Сьюард ~$300–450/н. Перелёт: Сиэтл→Анкоридж 3 ч 45. Возврат домой из Анкориджа.</div>
+        <div class="book"><span class="lab">бронь</span>автобусы Денали (день старта продаж 2027) · поезд GoldStar · китовый тур</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- BLOCKERS -->
+  <h2 class="block-title">🔴 Блокеры — это действия, не выбор</h2>
+  <p class="block-sub">Без них нельзя стартовать тур. Решаются заранее, дома.</p>
+  <div class="blockers">
+    <div class="bk">
+      <h4>🇨🇦 Виза Канады (TRV)</h4>
+      <p>Подать <b>до декабря 2026</b>. Срок 4–12 нед + биометрия; паспорта нужны на руках к марту для самого тура. Единственный этап, что может сорваться по бумагам. План Б: Банф → сразу Аляска.</p>
+    </div>
+    <div class="bk">
+      <h4>🏥 Страховка медицина США</h4>
+      <p>Полис ≥ <b>$1 млн</b> на 120 дней, включая эвакуацию (Аляска — глушь). В США без неё один день в больнице разорителен. Бронируется первой.</p>
+    </div>
+    <div class="bk school">
+      <h4>🎓 Онлайн-школа дочери</h4>
+      <p>Проверить договор: смена часовых поясов и где синхронные/прокторинг-экзамены. Якоря подогнать под её сессии. Интернет на Аляске и в парках рвётся (eSIM / зоны Starlink).</p>
+    </div>
+  </div>
+
+  <!-- BUDGET -->
+  <h2 class="block-title">💰 Бюджет · режим ~$100–130k</h2>
+  <p class="block-sub">4 человека · ~120 дней · без входных авиабилетов из Казахстана. Ужали со $150–220k: жильё на класс ниже (резиденции/4★/виллы с кухней), эконом-перелёты, кухня вместо ресторанов.</p>
+  <div class="budget">
+    <div class="brow"><span class="bname">🏨 Жильё (~$300–450/н)</span><span class="bbar"><i style="width:100%"></i></span><span class="bval">$40–55k</span></div>
+    <div class="brow"><span class="bname">🍽 Еда (часть в виллах)</span><span class="bbar"><i style="width:55%"></i></span><span class="bval">$20–28k</span></div>
+    <div class="brow"><span class="bname">✈️ Внутр. перелёты (10–12)</span><span class="bbar"><i style="width:36%"></i></span><span class="bval">$12–18k</span></div>
+    <div class="brow"><span class="bname">🚙 Аренда авто (SUV)</span><span class="bbar"><i style="width:24%"></i></span><span class="bval">$8–12k</span></div>
+    <div class="brow"><span class="bname">🎟 Парки / Disney / туры</span><span class="bbar"><i style="width:24%"></i></span><span class="bval">$8–12k</span></div>
+    <div class="brow"><span class="bname">🏥 Страховка</span><span class="bbar"><i style="width:10%"></i></span><span class="bval">$3–5k</span></div>
+    <div class="btotal"><span>Итого</span><b>≈ $91–130k <span style="font-size:13px;color:var(--muted);font-weight:600">(₸ ~45–65 млн)</span></b></div>
+    <p class="bnote">+ входные авиабилеты из Алматы (4 чел, эконом/премиум) — отдельно ~$8–20k.</p>
+  </div>
+
+  <!-- CHECKLIST -->
+  <h2 class="block-title">✅ Чеклист броней по дедлайнам</h2>
+  <p class="block-sub">Тур через ~9 месяцев — часть бронируется уже сейчас.</p>
+  <div class="chk">
+    <details open>
+      <summary><span class="when now">СЕЙЧАС</span> Лето–осень 2026 <span class="chev">▸</span></summary>
+      <ul>
+        <li>🔴 Виза Канады TRV (подать до декабря)</li>
+        <li>Лоджи Гранд-Каньона Южный край — бронь за 13 мес, окно уже открывается</li>
+        <li>Страховка с медициной США</li>
+      </ul>
+    </details>
+    <details>
+      <summary><span class="when">−6 мес</span> Лоджи под ключевые точки <span class="chev">▸</span></summary>
+      <ul>
+        <li>Йосемити — Ahwahnee / Yosemite Valley Lodge</li>
+        <li>Банф — Fairmont / Post Hotel</li>
+        <li>Аляска — Денали-лоджи + поезд GoldStar</li>
+      </ul>
+    </details>
+    <details>
+      <summary><span class="when">−3–4 мес</span> Активности и билеты <span class="chev">▸</span></summary>
+      <ul>
+        <li>Гид Антилопа-каньон · Алькатрас (SF)</li>
+        <li>Disneyland · китовый тур Сьюард</li>
+        <li>Входные авиабилеты из Алматы</li>
+      </ul>
+    </details>
+    <details>
+      <summary><span class="when">2027</span> В день старта продаж <span class="chev">▸</span></summary>
+      <ul>
+        <li>Автобусы по дороге Денали (ажиотаж — год реоткрытия)</li>
+      </ul>
+    </details>
+    <details>
+      <summary><span class="when">−1–2 мес</span> Финальная сверка <span class="chev">▸</span></summary>
+      <ul>
+        <li>Сверка виз (особенно изменения по Канаде)</li>
+        <li>Въездные E-формы (Мексика / острова при доборе)</li>
+      </ul>
+    </details>
+  </div>
+
+  <footer>
+    <b>Черновой каркас (v2)</b> — собран по ресёрчу с официальными источниками и проверен критиком-скептиком.
+    Даты открытия горных дорог (Йосемити Tioga/Glacier Point, Гранд-Каньон Сев. край, дорога Денали) — целевые, ±1–2 недели, зависят от снега; сверять сезон 2027 у NPS / Parks Canada.
+    Аляска-2027 — первый сезон после реоткрытия дороги Денали (риск сдвига сроков и толп).
+    Цены — ориентир premium-сегмента, без налогов (Карибы +22%, США +25–30% налог/чай); уточнять при брони.
+    Визы меняются — финальная сверка за 1–2 месяца. Виза США B1/B2 у семьи действует на 2027.
+  </footer>
+
+</div>
+</body>
+</html>
